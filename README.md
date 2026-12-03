@@ -56,7 +56,7 @@ Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de 
 
 ## Contact
 
-Pour toute question ou suggestion, veuillez contacter [jdemageaux@gmail.com](mailto:jdemageaux@gmail.com).
+Pour toute question ou suggestion, veuillez contacter [kalimoucho08@gmail.com](mailto:kalimoucho08@gmail.com).
 
 ---
 
